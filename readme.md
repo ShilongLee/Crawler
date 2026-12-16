@@ -92,12 +92,6 @@
 
 然后在你的代码中调用API，获取公开的信息。
 
-## 请求失败
-
-请求失败，多半是 IP 被风控。可以加一个 IP 代理池试试。还没有代理的话，[注册一个](https://www.rapidproxy.io/?ref=crawler)免费试用。
-
-[![RapidProxy 住宅代理](docs/assets/rapidproxy-banner.png)](https://www.rapidproxy.io/?ref=crawler)
-
 ## 文档
 
 快速上手：[快速上手](https://github.com/ShilongLee/Crawler/wiki/%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B)
